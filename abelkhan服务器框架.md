@@ -18,9 +18,9 @@ gate 网关服务器，支持动态扩展，为玩家提供接入服务
 服务器基于自研的RPC框架juggle(https://github.com/qianqians/abelkhan/tree/master/juggle)和c#语言的反射机制实现了二级的RPC机制，易于扩展和二次开发。
 
 
-abelkhan采用LGPL2协议开源(https://github.com/qianqians/abelkhan/blob/master/LICENSE),欢迎大家参与我们的项目。
+abelkhan采用[LGPL2协议](https://github.com/qianqians/abelkhan/blob/master/LICENSE)开源,欢迎大家参与。
 
-技术支持:theDarkforce@aliyun.com
-QQ:451517996
-微信:451517996
+技术支持:theDarkforce@aliyun.com  
+QQ:451517996  
+微信:451517996  
 手机:15013470639
