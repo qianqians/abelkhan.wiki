@@ -1,9 +1,5 @@
 
 abelkhan是一个开源的游戏服务器框架。目标是提供一个稳定、高效、可扩展的服务器框架。
- 
-论坛:http://abelkhan.com/forum.php?mod=forumdisplay&fid=2  
-博客:http://www.cnblogs.com/qianqians/  
-QQ群:494405542
   
 服务器框架采用分布式架构：
 
@@ -21,4 +17,5 @@ abelkhan采用[LGPL2协议](https://github.com/qianqians/abelkhan/blob/master/LI
 
 邮箱:theDarkforce@aliyun.com  
 微信:451517996  
-手机:15013470639
+手机:15013470639  
+QQ群:494405542
